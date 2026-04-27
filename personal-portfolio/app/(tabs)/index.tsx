@@ -18,7 +18,7 @@ export default function HomeScreen() {
           />
           <View style={styles.avatarContainer}>
             <Image
-            source={require('../../assets/images/me0002.png')}
+            source={require('../../assets/images/me0001.png')}
             style={styles.avatar}
             />
           </View>
