@@ -6,7 +6,7 @@ import { IconSymbol } from '@/components/ui/icon-symbol';
 const SKILL_GROUPS = [
   {
     category: "Languages",
-    icon: "code.slash",
+    icon: "terminal.fill",
     skills: ["Python", "Java", "JavaScript"]
   },
   {
