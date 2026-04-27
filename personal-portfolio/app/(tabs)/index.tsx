@@ -1,4 +1,3 @@
-import ParallaxScrollView from '@/components/parallax-scroll-view';
 import { IconSymbol } from '@/components/ui/icon-symbol';
 import { Colors } from '@/constants/theme';
 import { Link } from 'expo-router';
@@ -19,7 +18,7 @@ export default function HomeScreen() {
           />
           <View style={styles.avatarContainer}>
             <Image
-            source={{ uri: 'https://randomuser.me/api/portraits/women/44.jpg' }}
+            source={require('../../assets/images/me0002.png')}
             style={styles.avatar}
             />
           </View>
