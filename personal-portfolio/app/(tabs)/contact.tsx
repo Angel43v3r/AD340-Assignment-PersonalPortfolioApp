@@ -4,7 +4,7 @@ import { Colors } from "@/constants/theme";
 import { IconSymbol } from '@/components/ui/icon-symbol';
 
 export default function ContactScreen() {
-  const email = "your.email@example.com";
+  const email = "jovyannnelson@gmail.com";
   const github = "https://github.com/Angel43v3r";
   const linkedin = "https://www.linkedin.com/in/jovyann-nelson/";
 
